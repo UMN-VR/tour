@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@foss-earth/engine": "file:../../foss-earth/engine",
-    "@foss-earth/ui": "file:../../foss-earth/ui",
+    "@g-ai/3d-ui": "file:../../g-ai/3d-ui",
     "@babylonjs/core": "8.56.2",
     "@babylonjs/loaders": "8.56.2",
     "@umn-vr/minneapolis": "file:../minneapolis",

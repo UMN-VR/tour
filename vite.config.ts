@@ -6,7 +6,7 @@ import { createReadStream, existsSync, mkdirSync, readFileSync, statSync, writeF
 import { createRequire } from 'node:module'
 import path from 'node:path'
 import { appFiles, babylonBarrels, babylonShaderChunks, builtFrom, crossOriginIsolation, headsetEmulator, lazyFeatures, localSource, networkHttps } from 'foss-earth/vite'
-import { bootTerminal, browserRecovery, testPlans, warmPages } from '@foss-earth/ui/vite'
+import { bootTerminal, browserRecovery, testPlans, warmPages } from '@g-ai/3d-ui/vite'
 
 /** The tour's pages: the campus selector, and FOSS Earth's app with each campus's scene. */
 const TOUR_PAGES = {

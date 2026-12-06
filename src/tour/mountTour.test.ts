@@ -1,14 +1,14 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { mountGlobeApp } from "foss-earth";
 import { getAppSettings } from "foss-earth/settings";
-import { isBrowserRecoveryPage, markBrowserAppReady, reportBrowserAppFailure } from "@foss-earth/ui/browser";
+import { isBrowserRecoveryPage, markBrowserAppReady, reportBrowserAppFailure } from "@g-ai/3d-ui/browser";
 import { MINNEAPOLIS } from "./scenes";
 import { mountTour } from "./mountTour";
 import { applyTourPerformanceDefaults } from "./performanceDefaults";
 
 vi.mock("foss-earth", () => ({ mountGlobeApp: vi.fn() }));
 vi.mock("foss-earth/settings", () => ({ getAppSettings: vi.fn() }));
-vi.mock("@foss-earth/ui/browser", () => ({ isBrowserRecoveryPage: vi.fn(), markBrowserAppReady: vi.fn(), reportBrowserAppFailure: vi.fn() }));
+vi.mock("@g-ai/3d-ui/browser", () => ({ isBrowserRecoveryPage: vi.fn(), markBrowserAppReady: vi.fn(), reportBrowserAppFailure: vi.fn() }));
 vi.mock("./campusSunTime", () => ({ applyCampusSunTime: vi.fn() }));
 vi.mock("./performanceDefaults", () => ({ applyTourPerformanceDefaults: vi.fn() }));
 

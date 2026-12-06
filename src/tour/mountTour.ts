@@ -2,7 +2,7 @@ import { mountGlobeApp } from "foss-earth";
 import { getAppSettings } from "foss-earth/settings";
 import { describeError } from "foss-earth/diagnostics";
 import type { SceneExample } from "foss-earth/scenes";
-import { isBrowserRecoveryPage, markBrowserAppReady, reportBrowserAppFailure } from "@foss-earth/ui/browser";
+import { isBrowserRecoveryPage, markBrowserAppReady, reportBrowserAppFailure } from "@g-ai/3d-ui/browser";
 import { applyCampusSunTime } from "./campusSunTime";
 import { applyTourPerformanceDefaults } from "./performanceDefaults";
 
