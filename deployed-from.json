@@ -3,7 +3,7 @@
   "@foss-earth/about": "baaaa09178a21d92d2045e4e73dc25af0b31c41d",
   "@foss-earth/auth": "5f0c0d232faba1d44b858d4f282f7aae66074b46",
   "@foss-earth/dev": "a503ed30940079191e0b23a208c202c5fe681554",
-  "@foss-earth/engine": "758f3b089fc0d8da1249e926983ee48e5c42fb7e",
+  "@foss-earth/engine": "38194eaeb0c5003cd3386fc90c41f7ff59fd08d0",
   "@foss-earth/images": "c0a97a2d187e0af3bb9ba6aa26f180453308c1eb",
   "@foss-earth/preview-sheets": "0105456cf4e03cf2b526a503085b9f4e238a2dfc",
   "@foss-earth/rectangle-image": "ed68ff0736440d58f98eed2dd7274a5fd2874aed",
@@ -16,11 +16,11 @@
   "@foss-earth/sphere-tiled-cubemap": "28035754ca2f1c2cfcbfc530c9bae8326e93aa8a",
   "@foss-earth/toolbar": "31db176f55afd85d542dbf8649bc7f33c2647446",
   "@foss-earth/weather": "8fca3db061fa9f0f35596f7825a1efd63b7d1a3a",
-  "@g-ai/3d-ui": "7c9fe794e6a67173ad647b263ccc25b9d3198b2c",
+  "@g-ai/3d-ui": "aa95502312c43e99bd3781fda49039578771d906",
   "@g-ai/ui": "249aee35f23c85a60335b20248170c108093a84f",
   "@g-ai/versioning": "0866d02bc77df9cd0b6d3ee294eba66a70c129c3",
   "@umn-vr/minneapolis": "43cc5cca2dba16e09bec94f4dbce7284bc58c00e",
   "@umn-vr/st-paul": "09e52fcca8ddd2f2b859fb3abae8499cb104ecc9",
   "@umn-vr/twin-cities": "dc5f63ce9325673a0327d05d8de010e3c6a5806e",
-  "foss-earth": "d497d6ea25779b3bc936c9b600958b881d13e8a1"
+  "foss-earth": "93b40b7903a75f073cc98667e79cf7d03060d66c"
 }
